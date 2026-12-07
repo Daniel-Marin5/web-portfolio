@@ -40,7 +40,7 @@ img{max-width:100%}
 
 .home-hero h1{font-size:clamp(3.3rem,5.5vw,5.9rem);line-height:1.1;font-weight:800;max-width:670px;margin:1.15rem 0 1.35rem}
 
-.home-hero h1 em,.section-title em,.page-heading h1 em{font-family:Georgia,serif;font-weight:400;color:#6b7177;letter-spacing:-.06em}
+.home-hero h1 em,.section-title em,.page-heading h1 em{font-family:Georgia,serif;font-weight:500;color:#6b7177;letter-spacing:-.06em}
 
 .hero-lead{font-size:1.12rem;color:#5f656b;line-height:1.8;max-width:500px;margin-bottom:2rem}
 
