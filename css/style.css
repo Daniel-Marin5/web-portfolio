@@ -86,8 +86,6 @@ img{max-width:100%}
 
 .section-title{font-size:clamp(2.3rem,4.3vw,3.5rem);font-weight:800;line-height:1.15;margin:.8rem 0 0}
 
-.section-intro{color:var(--muted);max-width:380px;line-height:1.8}
-
 .feature-tile{background:#f4f5f6;padding:32px;border-radius:16px;height:100%}
 
 .feature-icon{display:grid;place-items:center;font-size:2.3rem;background:#e3e5e7;color:#50565c;border-radius:15px;height:65px;width:65px;margin-bottom:25px}
