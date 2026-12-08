@@ -9,7 +9,7 @@ Brief description of contents/features:
 
 Head: name, favicon with TUD logo
 
-Nav: brand styled name, links to each section, contact modal, hamburger icon for all if on smaller devices/screens
+Nav: brand styled name, links to each section, contact modal, hamburger icon for all if on smaller devices/screens, bootstrap scrollspy highlighting the link when you scroll over that section
 
 Hero: photo, name, degree, intro text, floating card
 
@@ -33,4 +33,4 @@ Footer: links to sections and additional links to linkedin and github
 
 Modals: project details (projects section cards), contact info (nav button) similar to other contact with irish flag phone number and hyperlinks
 
-Style: professional colour scheme of off whites and charcoals, tinting every other section background to add subtle but clear visual cues of section changes when scrolling, emphasising important information with darker colours and high font weight text, highlighting the relevant navbar section text when scrolled on that section 
+Style: professional colour scheme of off whites and charcoals, tinting every other section background to add subtle but clear visual cues of section changes when scrolling, emphasising important information with darker colours and high font weight text, card hover box shadow effect
